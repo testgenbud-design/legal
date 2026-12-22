@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="MyTST">
+  <rect width="32" height="32" rx="6" fill="#1A1918"/>
+  <path d="M8 22V10h2.6l5.4 7.4L21.4 10H24v12h-2.4v-8.1l-4.9 6.6h-1.4l-4.9-6.6V22H8z" fill="#FFFFFF"/>
+  <circle cx="24" cy="23.5" r="2.2" fill="#9F1239"/>
+</svg>
